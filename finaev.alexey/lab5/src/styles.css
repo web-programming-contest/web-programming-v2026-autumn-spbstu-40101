@@ -1,0 +1,94 @@
+body {
+  font-family: system-ui, sans-serif;
+  background: #2c2c2c;
+  color: white;
+  display: flex;
+  justify-content: center;
+  padding: 2rem;
+  margin: 0;
+}
+
+.game-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.board {
+  display: grid;
+  grid-template-columns: repeat(8, 60px);
+  grid-template-rows: repeat(8, 60px);
+  border: 4px solid #111;
+  box-shadow: 0 10px 30px rgb(0 0 0 / 0.5);
+}
+
+.square {
+  width: 60px;
+  height: 60px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  cursor: pointer;
+  user-select: none;
+  font-size: 40px;
+  position: relative;
+}
+
+.square.white {
+  background-color: #f0d9b5;
+  color: #b58863;
+}
+
+.square.black {
+  background-color: #b58863;
+  color: #f0d9b5;
+}
+
+.square.selected {
+  background-color: #7b61ff;
+}
+
+.move-indicator {
+  width: 20px;
+  height: 20px;
+  background-color: rgb(0 0 0 / 0.3);
+  border-radius: 50%;
+  position: absolute;
+  pointer-events: none;
+}
+
+.square.valid-move:has(.piece) .move-indicator {
+  width: 50px;
+  height: 50px;
+  background-color: transparent;
+  border: 4px solid rgb(255 0 0 / 0.5);
+  box-sizing: border-box;
+}
+
+.square.valid-move:has(.piece)::after {
+  width: 50px;
+  height: 50px;
+  background-color: transparent;
+  border: 4px solid rgb(255 0 0 / 0.5);
+  box-sizing: border-box;
+}
+
+.piece {
+  z-index: 1;
+  text-shadow: 1px 1px 2px rgb(0 0 0 / 0.5);
+}
+
+.status {
+  font-size: 1.2rem;
+  margin-bottom: 15px;
+  padding: 10px 20px;
+  background: #333;
+  border-radius: 8px;
+  border: 1px solid #555;
+}
+
+.status.mate {
+  background: #c0392b;
+  border-color: #e74c3c;
+  font-weight: bold;
+}
