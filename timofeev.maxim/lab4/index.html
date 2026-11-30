@@ -1,0 +1,149 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#f4f6fb" />
+    <title>Лабораторная работа 4 — Библиотеки</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main class="page-shell">
+      <header class="page-header">
+        <div>
+          <p class="eyebrow">Веб-программирование · Вариант 1</p>
+          <h1>Мои библиотеки</h1>
+          <p class="subtitle">Управление книжными коллекциями</p>
+        </div>
+        <div class="header-mark" aria-hidden="true">⌑</div>
+      </header>
+
+      <section class="panel library-panel">
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow">Коллекции</p>
+            <h2>Библиотеки</h2>
+          </div>
+          <span id="library-count" class="count-badge">0</span>
+        </div>
+        <form id="library-form" class="inline-form" data-testid="entity-form">
+          <label class="sr-only" for="library-name">Название библиотеки</label>
+          <input
+            id="library-name"
+            name="name"
+            type="text"
+            placeholder="Название новой библиотеки"
+            required
+            maxlength="60"
+          />
+          <button class="button button-primary" type="submit">
+            Добавить библиотеку
+          </button>
+        </form>
+        <div
+          id="library-tabs"
+          class="library-tabs"
+          data-testid="entity-list"
+        ></div>
+      </section>
+
+      <section class="panel books-panel">
+        <div class="section-heading books-heading">
+          <div>
+            <p class="eyebrow">Каталог</p>
+            <h2 id="active-library-title">Книги</h2>
+          </div>
+          <span id="book-count" class="count-badge">0 книг</span>
+        </div>
+
+        <form id="book-form" class="book-form">
+          <div class="form-title">Добавить книгу</div>
+          <div class="form-grid">
+            <label
+              >Название<input
+                name="title"
+                type="text"
+                placeholder="Например, Мастер и Маргарита"
+                required
+                maxlength="100"
+            /></label>
+            <label
+              >Автор<input
+                name="author"
+                type="text"
+                placeholder="Имя и фамилия автора"
+                required
+                maxlength="80"
+            /></label>
+            <label
+              >Год издания<input
+                name="year"
+                type="number"
+                min="1"
+                max="2100"
+                placeholder="2024"
+                required
+            /></label>
+            <label
+              >Жанр<input
+                name="genre"
+                type="text"
+                placeholder="Роман, фантастика..."
+                required
+                maxlength="50"
+            /></label>
+          </div>
+          <button class="button button-primary" type="submit">
+            ＋ Добавить книгу
+          </button>
+        </form>
+
+        <div class="toolbar">
+          <label class="search-field"
+            ><span aria-hidden="true">⌕</span
+            ><input
+              id="author-search"
+              type="search"
+              placeholder="Найти книги автора..."
+          /></label>
+          <label class="filter-field"
+            >Жанр<select id="genre-filter">
+              <option value="">Все жанры</option>
+            </select></label
+          >
+          <label class="filter-field"
+            >Год<select id="year-filter">
+              <option value="">Все годы</option>
+            </select></label
+          >
+        </div>
+        <div id="book-list" class="book-grid" aria-live="polite"></div>
+        <div id="empty-state" class="empty-state" hidden>
+          <div class="empty-icon">▤</div>
+          <h3>В этой библиотеке пока нет книг</h3>
+          <p>Добавьте первую книгу с помощью формы выше.</p>
+        </div>
+      </section>
+
+      <section class="stats-grid" aria-label="Статистика библиотеки">
+        <article class="stat-card">
+          <span>Уникальные авторы</span><strong id="authors-stat">0</strong>
+        </article>
+        <article class="stat-card">
+          <span>Жанры</span><strong id="genres-stat">0</strong>
+        </article>
+        <article class="stat-card">
+          <span>Годы издания</span><strong id="years-stat">0</strong>
+        </article>
+      </section>
+      <p
+        id="status-message"
+        class="status-message"
+        role="status"
+        aria-live="polite"
+      ></p>
+      <footer>Лабораторная работа №4 · Вариант 1</footer>
+    </main>
+    <script type="module" src="main.js"></script>
+  </body>
+</html>
