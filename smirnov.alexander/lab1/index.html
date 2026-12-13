@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Форма регистрации</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main class="registration">
+      <h1>Форма регистрации</h1>
+
+      <form class="fields" aria-label="Регистрация" action="index.html">
+        <label for="first-name">Имя</label>
+        <input id="first-name" name="first-name" type="text" />
+
+        <label for="last-name">Фамилия</label>
+        <input id="last-name" name="last-name" type="text" />
+
+        <fieldset>
+          <legend>Пол</legend>
+          <div class="fields">
+            <label for="male">Мужской</label>
+            <input id="male" name="gender" type="radio" value="male" />
+
+            <label for="female">Женский</label>
+            <input id="female" name="gender" type="radio" value="female" />
+          </div>
+        </fieldset>
+
+        <fieldset>
+          <legend>Владение языками</legend>
+          <div class="fields">
+            <label for="english">Английский</label>
+            <input id="english" name="languages[]" type="checkbox" value="en" />
+
+            <label for="german">Немецкий</label>
+            <input id="german" name="languages[]" type="checkbox" value="de" />
+
+            <label for="french">Французский</label>
+            <input id="french" name="languages[]" type="checkbox" value="fr" />
+          </div>
+        </fieldset>
+
+        <button type="submit">Отправить</button>
+      </form>
+    </main>
+  </body>
+</html>
