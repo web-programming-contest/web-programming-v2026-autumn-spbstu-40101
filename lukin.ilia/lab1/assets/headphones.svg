@@ -1,0 +1,27 @@
+<svg
+  xmlns="http://www.w3.org/2000/svg"
+  width="320"
+  height="240"
+  viewBox="0 0 320 240"
+  role="img"
+  aria-label="Беспроводные наушники"
+>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#eef2f7" />
+      <stop offset="1" stop-color="#d7dee8" />
+    </linearGradient>
+  </defs>
+  <rect width="320" height="240" fill="url(#bg)" />
+  <path
+    d="M80 150v-20a80 80 0 0 1 160 0v20"
+    fill="none"
+    stroke="#37474f"
+    stroke-width="14"
+    stroke-linecap="round"
+  />
+  <rect x="58" y="142" width="44" height="66" rx="18" fill="#37474f" />
+  <rect x="218" y="142" width="44" height="66" rx="18" fill="#37474f" />
+  <rect x="68" y="154" width="24" height="42" rx="12" fill="#78909c" />
+  <rect x="228" y="154" width="24" height="42" rx="12" fill="#78909c" />
+</svg>
