@@ -1,0 +1,65 @@
+[
+  {
+    "id": "017cc6a1-b4f0-4ea6-a309-cc3d49845804",
+    "createdAt": "2026-12-14T14:16:34.726Z",
+    "status": "Новый",
+    "customer": {
+      "name": "fktrc",
+      "phone": "+79113042807",
+      "email": "finaev0212212@mail.ru"
+    },
+    "items": [
+      {
+        "productId": 1,
+        "name": "Внешний аккумулятор 10000mAh, белый",
+        "quantity": 4
+      }
+    ],
+    "delivery": "pickup",
+    "address": "",
+    "payment": "cash"
+  },
+  {
+    "id": "5643d5a0-2a26-4619-bfcf-5eb661a3c548",
+    "createdAt": "2026-12-14T14:22:10.924Z",
+    "status": "Новый",
+    "customer": {
+      "name": "f",
+      "phone": "+79113042807",
+      "email": "finaev0212212@mail.ru"
+    },
+    "items": [
+      {
+        "productId": 1,
+        "name": "Внешний аккумулятор 10000mAh, белый",
+        "quantity": 4
+      }
+    ],
+    "delivery": "pickup",
+    "address": "",
+    "payment": "card"
+  },
+  {
+    "id": "9ab7f625-cb08-4af1-99ca-106d7466d1ed",
+    "createdAt": "2026-12-14T14:38:52.089Z",
+    "status": "Новый",
+    "customer": {
+      "name": "пр",
+      "phone": "+79113042807",
+      "email": "finaev0212212@mail.ru"
+    },
+    "items": [
+      {
+        "productId": 1,
+        "name": "Внешний аккумулятор 10000mAh, белый",
+        "price": 102099,
+        "quantity": 4,
+        "subtotal": 408396
+      }
+    ],
+    "delivery": "pickup",
+    "address": "",
+    "payment": "card",
+    "total": 408396
+  }
+]
