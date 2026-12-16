@@ -1,0 +1,37 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+}
+
+h1 {
+  text-align: center;
+}
+
+.logup-form {
+  margin: 0 auto;
+  max-width: 420px;
+  padding: 20px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+  background: #fff;
+  color: #000;
+}
+
+.logup-form label {
+  display: block;
+  margin-bottom: 20px;
+}
+
+.logup-form input:not([type='checkbox']),
+.logup-form select,
+.logup-form button {
+  width: 100%;
+}
+
+.logup-form button {
+  background: #008000;
+  color: #fff;
+}
