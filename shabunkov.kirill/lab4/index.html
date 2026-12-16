@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Пользователи и друзья</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main class="app">
+      <h1>Пользователи и друзья</h1>
+
+      <section class="panel" aria-labelledby="user-form-title">
+        <h2 id="user-form-title">Добавление пользователя</h2>
+
+        <form class="form" data-testid="entity-form">
+          <label class="form-field">
+            ID пользователя
+            <input name="id" type="number" min="1" required />
+          </label>
+
+          <label class="form-field">
+            Имя
+            <input name="name" type="text" minlength="2" required />
+          </label>
+
+          <button type="submit">Добавить пользователя</button>
+        </form>
+      </section>
+
+      <section class="panel" aria-labelledby="friend-form-title">
+        <h2 id="friend-form-title">Управление друзьями</h2>
+
+        <form class="form" data-testid="friend-form">
+          <label class="form-field">
+            Пользователь
+            <select name="userId" required>
+              <option value="">Выберите пользователя</option>
+            </select>
+          </label>
+
+          <label class="form-field">
+            Друг
+            <select name="friendId" required>
+              <option value="">Выберите друга</option>
+            </select>
+          </label>
+
+          <div class="form-actions">
+            <button type="submit" data-action="add">Добавить друга</button>
+
+            <button class="secondary-button" type="submit" data-action="remove">
+              Удалить друга
+            </button>
+          </div>
+        </form>
+
+        <p
+          class="status"
+          data-testid="status"
+          role="status"
+          aria-live="polite"
+        ></p>
+      </section>
+
+      <section class="panel" aria-labelledby="user-list-title">
+        <h2 id="user-list-title">Список пользователей</h2>
+
+        <div class="user-list" data-testid="entity-list"></div>
+
+        <p class="empty-message" data-testid="empty-message">
+          Пользователей пока нет.
+        </p>
+      </section>
+    </main>
+
+    <script type="module" src="main.js"></script>
+  </body>
+</html>
