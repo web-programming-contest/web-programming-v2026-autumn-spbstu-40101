@@ -1,0 +1,18 @@
+[data-testid='entity-list'] {
+  margin: 10px;
+}
+
+.user label {
+  display: block;
+  margin-bottom: 20px;
+  width: 400px;
+}
+
+.user input:not([type='checkbox']),
+.user button {
+  width: 80%;
+}
+
+.user button {
+  margin: 2px 0;
+}
